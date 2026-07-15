@@ -1,0 +1,6 @@
+{
+  "name": "Emergency Blood Donor System",
+  "description": "An Emergency Blood Donor platform connecting hospitals and donors instantly, featuring One-Tap SOS, donor eligibility checker, QR donor ID verification, priority levels, reward badges, demand prediction, and blood camp registrations.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
